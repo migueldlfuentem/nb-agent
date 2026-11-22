@@ -1,0 +1,1140 @@
+
+Decision: WAIT, at time 3 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9998424151593823 opponent aspiration level: 1.5758484061772652E-4
+Decision: WAIT, at time 299 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9843717516399675 opponent aspiration level: 0.015628248360032473
+Decision: WAIT, at time 600 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9687964811747117 opponent aspiration level: 0.03120351882528823
+Decision: WAIT, at time 900 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9534286344129754 opponent aspiration level: 0.04657136558702462
+Decision: WAIT, at time 1199 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9382651088718148 opponent aspiration level: 0.06173489112818516
+Decision: WAIT, at time 1497 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9233028535359469 opponent aspiration level: 0.07669714646405315
+Decision: WAIT, at time 1799 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9082915726801576 opponent aspiration level: 0.09170842731984244
+Decision: WAIT, at time 2096 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8936763835342324 opponent aspiration level: 0.10632361646576763
+Decision: WAIT, at time 2395 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.879109109232697 opponent aspiration level: 0.12089089076730294
+Decision: WAIT, at time 2694 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8646871977456586 opponent aspiration level: 0.13531280225434142
+Decision: WAIT, at time 2993 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8504091985376633 opponent aspiration level: 0.1495908014623367
+Decision: WAIT, at time 3293 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8362266370055911 opponent aspiration level: 0.16377336299440895
+Decision: WAIT, at time 3592 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8222326378875024 opponent aspiration level: 0.1777673621124975
+Decision: WAIT, at time 3891 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8083782810288896 opponent aspiration level: 0.19162171897111036
+Decision: WAIT, at time 4190 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7946621729781407 opponent aspiration level: 0.20533782702185935
+
+4201 Alice: Proposal received David24
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      38.0       7.0
+lb               0.0       0.0       0.0      38.0       0.0
+
+nut              ---       ---       ---        34         3
+prb                -         -         -        67         -
+Expansion heuristic: 96.84576
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 4488 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7811281231087626 opponent aspiration level: 0.2188718768912375
+
+4492 Alice: Proposal received David25
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      38.0       7.0
+lb               0.0       0.0       0.0      38.0       0.0
+
+nut              ---       ---       ---        34         3
+prb                -         -         -        67         -
+Expansion heuristic: 96.84576
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 4787 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7676839368718517 opponent aspiration level: 0.23231606312814834
+
+4794 Alice: Proposal received David28
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      38.0       7.0
+lb               0.0       0.0       0.0      38.0       0.0
+
+nut              ---       ---       ---        34         3
+prb                -         -         -        67         -
+Expansion heuristic: 96.84576
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 5086 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7543739064632422 opponent aspiration level: 0.24562609353675774
+
+5092 Alice: Proposal received David30
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      38.0       7.0
+lb               0.0       0.0       0.0      38.0       0.0
+
+nut              ---       ---       ---        34         3
+prb                -         -         -        67         -
+Expansion heuristic: 96.84576
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 5385 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7411966931789064 opponent aspiration level: 0.25880330682109365
+
+5391 Alice: Proposal received David21
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      34.0       7.0
+lb               0.0       0.0       0.0      34.0       0.0
+
+nut              ---       ---       ---        29         3
+prb                -         -         -        64         -
+Expansion heuristic: 93.53479
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 5684 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7281509716733745 opponent aspiration level: 0.2718490283266255
+
+5688 Alice: Proposal received David22
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      35.0       7.0
+lb               0.0       0.0       0.0      35.0       0.0
+
+nut              ---       ---       ---        31         3
+prb                -         -         -        65         -
+Expansion heuristic: 94.36253
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 5983 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7152354298264344 opponent aspiration level: 0.2847645701735656
+
+5988 Alice: Proposal received David16
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      28.0       7.0
+lb               0.0       0.0       0.0      28.0       0.0
+
+nut              ---       ---       ---        22         3
+prb                -         -         -        61         -
+Expansion heuristic: 88.568344
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 6285 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.70232112302004 opponent aspiration level: 0.29767887697996
+
+6287 Alice: Proposal received David14
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      25.0       7.0
+lb               0.0       0.0       0.0      25.0       0.0
+
+nut              ---       ---       ---        19         3
+prb                -         -         -        59         -
+Expansion heuristic: 86.08511
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 6583 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6897054526497355 opponent aspiration level: 0.31029454735026457
+
+6586 Alice: Proposal received David15
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      27.0       7.0
+lb               0.0       0.0       0.0      27.0       0.0
+
+nut              ---       ---       ---        21         3
+prb                -         -         -        60         -
+Expansion heuristic: 87.7406
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 6883 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.677131845830617 opponent aspiration level: 0.322868154169383
+
+6885 Alice: Proposal received David12
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      23.0       7.0
+lb               0.0       0.0       0.0      23.0       0.0
+
+nut              ---       ---       ---        17         3
+prb                -         -         -        58         -
+Expansion heuristic: 84.429634
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 7181 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6647666958494323 opponent aspiration level: 0.3352333041505678
+
+7191 Alice: Proposal received David13
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      24.0       7.0
+lb               0.0       0.0       0.0      24.0       0.0
+
+nut              ---       ---       ---        18         3
+prb                -         -         -        59         -
+Expansion heuristic: 85.25738
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 7481 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6524427741267461 opponent aspiration level: 0.3475572258732539
+
+7483 Alice: Proposal received David17
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      29.0       7.0
+lb               0.0       0.0       0.0      29.0       0.0
+
+nut              ---       ---       ---        24         3
+prb                -         -         -        62         -
+Expansion heuristic: 89.39608
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 7780 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6402827035126568 opponent aspiration level: 0.35971729648734313
+
+7781 Alice: Proposal received David10
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      20.0       7.0
+lb               0.0       0.0       0.0      20.0       0.0
+
+nut              ---       ---       ---        13         3
+prb                -         -         -        56         -
+Expansion heuristic: 81.9464
+---------------------------------------
+
+
+Still waiting for: {4}
+
+8084 Alice: Proposal received David18
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      30.0       7.0
+lb               0.0       0.0       0.0      30.0       0.0
+
+nut              ---       ---       ---        25         3
+prb                -         -         -        62         -
+Expansion heuristic: 90.22382
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 8085 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6280436829533933 opponent aspiration level: 0.37195631704660664
+
+8382 Alice: Proposal received David23
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      37.0       7.0
+lb               0.0       0.0       0.0      37.0       0.0
+
+nut              ---       ---       ---        33         3
+prb                -         -         -        66         -
+Expansion heuristic: 96.01802
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 8382 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6161667401395963 opponent aspiration level: 0.38383325986040373
+
+8681 Alice: Proposal received David9
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      19.0       7.0
+lb               0.0       0.0       0.0      19.0       0.0
+
+nut              ---       ---       ---        12         3
+prb                -         -         -        56         -
+Expansion heuristic: 81.118675
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 8682 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6043293977891371 opponent aspiration level: 0.3956706022108629
+
+8978 Alice: Proposal received David7
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      17.0       7.0
+lb               0.0       0.0       0.0      17.0       0.0
+
+nut              ---       ---       ---        10         3
+prb                -         -         -        55         -
+Expansion heuristic: 79.46319
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 8981 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5926494372941138 opponent aspiration level: 0.4073505627058862
+
+9280 Alice: Proposal received David8
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      18.0       7.0
+lb               0.0       0.0       0.0      18.0       0.0
+
+nut              ---       ---       ---        11         3
+prb                -         -         -        55         -
+Expansion heuristic: 80.29093
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 9281 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5810475485420765 opponent aspiration level: 0.4189524514579234
+Decision: WAIT, at time 9580 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5695999112025861 opponent aspiration level: 0.43040008879741387
+
+9584 Alice: Proposal received David11
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      22.0       7.0
+lb               0.0       0.0       0.0      22.0       0.0
+
+nut              ---       ---       ---        16         3
+prb                -         -         -        58         -
+Expansion heuristic: 83.60189
+---------------------------------------
+
+
+Still waiting for: {4}
+
+9887 Alice: Proposal received David6
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      15.0       7.0
+lb               0.0       0.0       0.0      15.0       0.0
+
+nut              ---       ---       ---         8         3
+prb                -         -         -        54         -
+Expansion heuristic: 77.8077
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 9889 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5578894238016563 opponent aspiration level: 0.4421105761983437
+
+10186 Alice: Proposal received David20
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      33.0       7.0
+lb               0.0       0.0       0.0      33.0       0.0
+
+nut              ---       ---       ---        28         3
+prb                -         -         -        64         -
+Expansion heuristic: 92.707054
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 10187 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5467102013777281 opponent aspiration level: 0.453289798622272
+
+10487 Alice: Proposal received David19
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      32.0       7.0
+lb               0.0       0.0       0.0      32.0       0.0
+
+nut              ---       ---       ---        27         3
+prb                -         -         -        63         -
+Expansion heuristic: 91.87931
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 10488 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5355313003929003 opponent aspiration level: 0.46446869960709974
+
+10783 Alice: Proposal received David5
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      14.0       7.0
+lb               0.0       0.0       0.0      14.0       0.0
+
+nut              ---       ---       ---         6         3
+prb                -         -         -        53         -
+Expansion heuristic: 76.979965
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 10788 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5245012744500003 opponent aspiration level: 0.4754987255499997
+
+11084 Alice: Proposal received David67
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               18.0       0.0      10.0      38.0       7.0
+lb              18.0       0.0       0.0      38.0       0.0
+
+nut                2       ---       ---        34         3
+prb               51         -         -        67         -
+Expansion heuristic: 49.74953
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 11088 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5135816803587461 opponent aspiration level: 0.486418319641254
+
+11386 Alice: Proposal received David4
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      13.0       7.0
+lb               0.0       0.0       0.0      13.0       0.0
+
+nut              ---       ---       ---         5         3
+prb                -         -         -        52         -
+Expansion heuristic: 76.15222
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 11387 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5028072663195516 opponent aspiration level: 0.49719273368044836
+
+11683 Alice: Proposal received David48
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               18.0       0.0      10.0      38.0       7.0
+lb              18.0       0.0       0.0      38.0       0.0
+
+nut                2       ---       ---        34         3
+prb               51         -         -        67         -
+Expansion heuristic: 49.74953
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 11687 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.49210487112700074 opponent aspiration level: 0.5078951288729993
+
+11982 Alice: Proposal received David38
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               18.0       0.0      10.0      38.0       7.0
+lb              18.0       0.0       0.0      38.0       0.0
+
+nut                2       ---       ---        34         3
+prb               51         -         -        67         -
+Expansion heuristic: 49.74953
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 11988 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.481474488071699 opponent aspiration level: 0.518525511928301
+
+12284 Alice: Proposal received David31
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               18.0       0.0      10.0      38.0       7.0
+lb              18.0       0.0       0.0      38.0       0.0
+
+nut                2       ---       ---        34         3
+prb               51         -         -        67         -
+Expansion heuristic: 49.74953
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 12290 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.47091610330193334 opponent aspiration level: 0.5290838966980667
+
+12582 Alice: Proposal received David3
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      12.0       7.0
+lb               0.0       0.0       0.0      12.0       0.0
+
+nut              ---       ---       ---         4         3
+prb                -         -         -        52         -
+Expansion heuristic: 75.32448
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 12589 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.46056743729457605 opponent aspiration level: 0.539432562705424
+Decision: WAIT, at time 12891 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.45021976087188076 opponent aspiration level: 0.5497802391281192
+
+12902 Alice: Proposal received David47
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 13190 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.44007761796027545 opponent aspiration level: 0.5599223820397246
+
+13203 Alice: Proposal received David59
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 13492 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.4299364448846912 opponent aspiration level: 0.5700635551153088
+
+13493 Alice: Proposal received David32
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 13789 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.4200628595401028 opponent aspiration level: 0.5799371404598972
+
+13797 Alice: Proposal received David43
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 14090 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.41015614823723046 opponent aspiration level: 0.5898438517627695
+
+14095 Alice: Proposal received David62
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 14390 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.400381369587003 opponent aspiration level: 0.599618630412997
+
+14397 Alice: Proposal received David51
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 14687 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3908007432789907 opponent aspiration level: 0.6091992567210093
+
+14698 Alice: Proposal received David66
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 14987 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.381219749595359 opponent aspiration level: 0.618780250404641
+
+14994 Alice: Proposal received David33
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 15285 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3717975984520009 opponent aspiration level: 0.6282024015479991
+
+15295 Alice: Proposal received David39
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 15590 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3622511498526385 opponent aspiration level: 0.6377488501473615
+
+15591 Alice: Proposal received David61
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 15887 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3530484820619134 opponent aspiration level: 0.6469515179380866
+
+15898 Alice: Proposal received David58
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 16186 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.34387598455436164 opponent aspiration level: 0.6561240154456384
+
+16195 Alice: Proposal received David2
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0      10.0       7.0
+lb               0.0       0.0       0.0      10.0       0.0
+
+nut              ---       ---       ---         2         3
+prb                -         -         -        51         -
+Expansion heuristic: 73.669
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 16487 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.33473458071748863 opponent aspiration level: 0.6652654192825114
+
+16495 Alice: Proposal received David57
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 16786 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3257448325828627 opponent aspiration level: 0.6742551674171373
+
+16798 Alice: Proposal received David52
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 17085 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3168447906666695 opponent aspiration level: 0.6831552093333305
+
+17092 Alice: Proposal received David50
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 17385 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.30800423883054473 opponent aspiration level: 0.6919957611694553
+
+17390 Alice: Proposal received David54
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+
+17692 Alice: Proposal received David46
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 17692 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.299049033267195 opponent aspiration level: 0.700950966732805
+
+17989 Alice: Proposal received David45
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 17990 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.2904441123950354 opponent aspiration level: 0.7095558876049646
+
+18292 Alice: Proposal received David42
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 18292 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.28181099652752417 opponent aspiration level: 0.7181890034724758
+Decision: WAIT, at time 18588 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.2734338368712097 opponent aspiration level: 0.7265661631287903
+
+18604 Alice: Proposal received David63
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 18890 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.26497215632841487 opponent aspiration level: 0.7350278436715851
+
+18891 Alice: Proposal received David53
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 19188 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.25670614762139987 opponent aspiration level: 0.7432938523786001
+
+19200 Alice: Proposal received David37
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 19490 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.24841305440303008 opponent aspiration level: 0.7515869455969699
+
+19498 Alice: Proposal received David35
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 19790 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.2402576363450175 opponent aspiration level: 0.7597423636549825
+
+19808 Alice: Proposal received David34
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 20088 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.23223742632117206 opponent aspiration level: 0.7677625736788279
+
+20091 Alice: Proposal received David60
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 20388 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.22424395752509807 opponent aspiration level: 0.7757560424749019
+
+20401 Alice: Proposal received David56
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 20687 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.21635676486037603 opponent aspiration level: 0.783643235139624
+
+20690 Alice: Proposal received David27
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 20988 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.20849630883647574 opponent aspiration level: 0.7915036911635243
+
+20994 Alice: Proposal received David55
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 21286 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.20079198164112788 opponent aspiration level: 0.7992080183588721
+
+21292 Alice: Proposal received David44
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 21583 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.19318974700407365 opponent aspiration level: 0.8068102529959263
+
+21593 Alice: Proposal received David41
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 21885 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.18553679360880015 opponent aspiration level: 0.8144632063911998
+
+21896 Alice: Proposal received David36
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 22184 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.178035849062401 opponent aspiration level: 0.821964150937599
+
+22190 Alice: Proposal received David64
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 22487 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.17051091258513285 opponent aspiration level: 0.8294890874148672
+
+22488 Alice: Proposal received David29
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 22784 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.1632088332590631 opponent aspiration level: 0.8367911667409369
+
+22789 Alice: Proposal received David49
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 23084 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.1559064739298045 opponent aspiration level: 0.8440935260701955
+
+23089 Alice: Proposal received David40
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 23383 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.14870120217529648 opponent aspiration level: 0.8512987978247035
+
+23399 Alice: Proposal received David65
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 23684 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.14152035543119623 opponent aspiration level: 0.8584796445688038
+
+23698 Alice: Proposal received David1
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               16.0       0.0      10.0       9.0       7.0
+lb               0.0       0.0       0.0       9.0       0.0
+
+nut              ---       ---       ---         1         3
+prb                -         -         -        50         -
+Expansion heuristic: 72.841255
+---------------------------------------
+
+
+Still waiting for: {4}
+Decision: WAIT, at time 23984 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.13443513963163622 opponent aspiration level: 0.8655648603683638
+
+24005 Alice: Proposal received David26
+
+             Charles       Bob       Eve     David     Alice
+ub              89.0      54.0     126.0      95.0     148.0
+e               17.0       0.0      10.0      38.0       7.0
+lb              17.0       0.0       0.0      38.0       0.0
+
+nut                1       ---       ---        34         3
+prb               50         -         -        67         -
+Expansion heuristic: 49.0862
+---------------------------------------
+
+
+Still waiting for: {0, 4}
+Decision: WAIT, at time 24287 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.12735107354943276 opponent aspiration level: 0.8726489264505672
+Decision: WAIT, at time 24586 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.12043074826345779 opponent aspiration level: 0.8795692517365422
+Decision: WAIT, at time 24885 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.11357947899578658 opponent aspiration level: 0.8864205210042134
+Decision: WAIT, at time 25185 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.10677400530538828 opponent aspiration level: 0.8932259946946117
+Decision: WAIT, at time 25484 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.10005901291094332 opponent aspiration level: 0.8999409870890567
+Decision: WAIT, at time 25785 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.09336678353845085 opponent aspiration level: 0.9066332164615492
+Decision: WAIT, at time 26083 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.08680747901524921 opponent aspiration level: 0.9131925209847508
+Decision: WAIT, at time 26385 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.08022668218976037 opponent aspiration level: 0.9197733178102396
+Decision: WAIT, at time 26688 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.07369074718983215 opponent aspiration level: 0.9263092528101678
+Decision: WAIT, at time 26986 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.06732713102423282 opponent aspiration level: 0.9326728689757672
+Decision: WAIT, at time 27284 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.06102680431255603 opponent aspiration level: 0.938973195687444
+Decision: WAIT, at time 27584 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.054747484341492014 opponent aspiration level: 0.945252515658508
+Decision: WAIT, at time 27891 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.0483867274361206 opponent aspiration level: 0.9516132725638794
+Decision: WAIT, at time 28187 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.04231558937102864 opponent aspiration level: 0.9576844106289714
+Decision: WAIT, at time 28485 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.03626401537664237 opponent aspiration level: 0.9637359846233576
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		3		3
+oppAsp	97		34		34
+
+
+---------------------------------------
+28792 ***Received a CONFIRMATION of proposal David24
+DEAL CONFIRMED: David24
+---------------------------------------
+
+
+Decision: WAIT, at time 29083 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.024301216121813907 opponent aspiration level: 0.9756987838781861
+
+
+---------------------------------------
+29152 David67 ACCEPTED by 0
+---------------------------------------
+
+
+Decision: WAIT, at time 29383 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.018389590182267157 opponent aspiration level: 0.9816104098177328
+
+
+---------------------------------------
+29446 David48 ACCEPTED by 0
+---------------------------------------
+
+
+Decision: WAIT, at time 29683 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.012537151029961446 opponent aspiration level: 0.9874628489700386
+
+
+---------------------------------------
+29760 David38 ACCEPTED by 0
+---------------------------------------
+
+

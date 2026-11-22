@@ -1,0 +1,86 @@
+RunMarketAndFiveAgents.main() duration=30s agentLogs=true instance=/Users/migueldlf/Documents/uimp/sistemas_multiagente/practica/Pr_ctica_Negociaci_n/nb-agent/experiments/ej3/instances/inst_05.ser
+RunFiveAgents.main() starting agent Alice a1=8.0 a2=1.0
+RunFiveAgents.main() starting agent Bob a1=1.0 a2=8.0
+RunFiveAgents.main() starting agent Charles a1=8.0 a2=8.0
+CmNegotiator.negotiate() Alice waiting for start message.
+RunFiveAgents.main() starting agent David a1=2.0 a2=4.0
+CmNegotiator.negotiate() Bob waiting for start message.
+CmNegotiator.negotiate() Charles waiting for start message.
+RunFiveAgents.main() starting agent Eve a1=1.0 a2=1.0
+CmNegotiator.negotiate() David waiting for start message.
+CmNegotiator.negotiate() Eve waiting for start message.
+CommodityMarketNotary.processAgentEntering() Five agents have registered. Let's start!
+
+REQUIREMENTS
+                GOLD       OIL      IRON     GRAIN      WOOD
+     Eve:          0         0         0         9         5
+   David:          2         0         0         0         1
+   Alice:          8         2         0         0         0
+     Bob:          0         0         0         1         7
+ Charles:          0         2         4         0         0
+ASSETS
+     Eve:         47       294        57       103        24
+   David:         57       190        46       144       264
+   Alice:         89       221        69       174       192
+     Bob:        182       250        84       294       256
+ Charles:        136       133       185        84       125
+CmNegotiator.negotiate() Bob Has received start message.
+CmNegotiator.negotiate() Alice Has received start message.
+CmNegotiator.negotiate() Charles Has received start message.
+CmNegotiator.negotiate() David Has received start message.
+CmNegotiator.negotiate() Eve Has received start message.
+
+Negotiation Sever started!
+
+29 seconds to go till deadline.
+28 seconds to go till deadline.
+27 seconds to go till deadline.
+26 seconds to go till deadline.
+25 seconds to go till deadline.
+24 seconds to go till deadline.
+23 seconds to go till deadline.
+22 seconds to go till deadline.
+21 seconds to go till deadline.
+20 seconds to go till deadline.
+19 seconds to go till deadline.
+18 seconds to go till deadline.
+17 seconds to go till deadline.
+16 seconds to go till deadline.
+15 seconds to go till deadline.
+14 seconds to go till deadline.
+13 seconds to go till deadline.
+12 seconds to go till deadline.
+11 seconds to go till deadline.
+10 seconds to go till deadline.
+9 seconds to go till deadline.
+8 seconds to go till deadline.
+7 seconds to go till deadline.
+6 seconds to go till deadline.
+5 seconds to go till deadline.
+4 seconds to go till deadline.
+3 seconds to go till deadline.
+2 seconds to go till deadline.
+1 seconds to go till deadline.
+Notary.handleIncomingMessage() proposal Eve6 accepted by: David
+CommodityMarketNotary.verifyValidity() DEAL CONFIRMED: Agents: [Eve, David]
+Eve supplies 7 units of GOLD to David
+David supplies 10 units of WOOD to Eve
+David supplies 10 units of WOOD to Eve
+David supplies 10 units of WOOD to Eve
+David supplies 10 units of WOOD to Eve
+
+Notary.handleIncomingMessage() proposal CONFIRMED: Eve6
+UTILITIES:
+              BEFORE     AFTER
+     Eve:          4        11
+   David:         28        32
+   Alice:         11        11
+     Bob:         36        36
+ Charles:         46        46
+Server has stopped.
+Negotiations have finished!
+NB3STATS agent=Alice a1=8.0 a2=1.0 ubEvaluations=52294 ubTightened=5135 ubPrunedImproved=6 ubPrunedOnlyByImprovement=0 avgUbOriginal=89.15 avgUbImproved=88.85 foundByUs=0 proposedByUs=0 acceptedByUs=0 dealsMade=0
+NB3STATS agent=Eve a1=1.0 a2=1.0 ubEvaluations=58551 ubTightened=8274 ubPrunedImproved=53 ubPrunedOnlyByImprovement=0 avgUbOriginal=122.04 avgUbImproved=121.30 foundByUs=55 proposedByUs=12 acceptedByUs=0 dealsMade=1
+NB3STATS agent=David a1=2.0 a2=4.0 ubEvaluations=68854 ubTightened=6529 ubPrunedImproved=13 ubPrunedOnlyByImprovement=0 avgUbOriginal=123.28 avgUbImproved=122.89 foundByUs=40 proposedByUs=0 acceptedByUs=1 dealsMade=1
+NB3STATS agent=Charles a1=8.0 a2=8.0 ubEvaluations=290417 ubTightened=4327 ubPrunedImproved=497 ubPrunedOnlyByImprovement=0 avgUbOriginal=94.18 avgUbImproved=93.73 foundByUs=0 proposedByUs=0 acceptedByUs=0 dealsMade=0
+NB3STATS agent=Bob a1=1.0 a2=8.0 ubEvaluations=415583 ubTightened=2 ubPrunedImproved=7304 ubPrunedOnlyByImprovement=0 avgUbOriginal=93.12 avgUbImproved=93.12 foundByUs=0 proposedByUs=0 acceptedByUs=0 dealsMade=0

@@ -1,0 +1,3431 @@
+
+Decision: WAIT, at time 10 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9973463782794317 opponent aspiration level: 5.251859176829234E-4
+Decision: WAIT, at time 298 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.923898887749747 opponent aspiration level: 0.015575201144701744
+Decision: WAIT, at time 597 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8534192718598612 opponent aspiration level: 0.031046996173926665
+Decision: WAIT, at time 896 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7883730482674736 opponent aspiration level: 0.04636441272992528
+Decision: WAIT, at time 1195 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.728341347608928 opponent aspiration level: 0.06152899121010785
+Decision: WAIT, at time 1494 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6729375918653129 opponent aspiration level: 0.07654225664170938
+Decision: WAIT, at time 1800 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6206563762824806 opponent aspiration level: 0.0917519103708726
+Decision: WAIT, at time 2099 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5735542363518055 opponent aspiration level: 0.1064636097522732
+Decision: WAIT, at time 2398 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5300832797223396 opponent aspiration level: 0.12102851493915562
+Decision: WAIT, at time 2697 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.48996357235740484 opponent aspiration level: 0.1354480906525549
+Decision: WAIT, at time 2996 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.4529367608067021 opponent aspiration level: 0.14972378699843406
+Decision: WAIT, at time 3299 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.4183255813960123 opponent aspiration level: 0.16404515416151663
+Decision: WAIT, at time 3594 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.38722646043236375 opponent aspiration level: 0.17784926980964963
+Decision: WAIT, at time 3895 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3580263444462216 opponent aspiration level: 0.1917479818460345
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	33		34		-
+oppAsp	21		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles24
+node id: 679
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.3308259282400813
+opp asp level: 0.20564444796599007
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	31		34		-
+oppAsp	22		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles26
+node id: 685
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.306385587048036
+opp asp level: 0.2190390089206676
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	28		34		-
+oppAsp	23		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles61
+node id: 843
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.2834376459026
+opp asp level: 0.2325253596807071
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	26		30		-
+oppAsp	25		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles21
+node id: 661
+Charles normalized utility: 0.2987013
+David normalized utility: 0.006849315
+my asp level: 0.26206123936619763
+opp asp level: 0.24600953115847427
+my orig gub: 84.0
+my e: 30.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	24		25		-
+oppAsp	26		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles17
+node id: 637
+Charles normalized utility: 0.24675325
+David normalized utility: 0.006849315
+my asp level: 0.24266631050969523
+opp asp level: 0.2591382035844164
+my orig gub: 84.0
+my e: 26.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	22		26		-
+oppAsp	27		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles18
+node id: 643
+Charles normalized utility: 0.25974026
+David normalized utility: 0.006849315
+my asp level: 0.22458869858781727
+opp asp level: 0.27226650736444624
+my orig gub: 84.0
+my e: 27.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	21		31		-
+oppAsp	29		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles22
+node id: 667
+Charles normalized utility: 0.3116883
+David normalized utility: 0.006849315
+my asp level: 0.2080733105319411
+opp asp level: 0.2851340580116783
+my orig gub: 84.0
+my e: 31.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	19		19		-
+oppAsp	30		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles14
+node id: 619
+Charles normalized utility: 0.19480519
+David normalized utility: 0.006849315
+my asp level: 0.19248334701614844
+opp asp level: 0.298171366828762
+my orig gub: 84.0
+my e: 22.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	18		23		-
+oppAsp	31		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles16
+node id: 631
+Charles normalized utility: 0.23376623
+David normalized utility: 0.006849315
+my asp level: 0.17843506334787784
+opp asp level: 0.31078129744665445
+my orig gub: 84.0
+my e: 25.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	17		17		-
+oppAsp	32		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles12
+node id: 607
+Charles normalized utility: 0.16883117
+David normalized utility: 0.006849315
+my asp level: 0.16538272342053018
+opp asp level: 0.32334919210554003
+my orig gub: 84.0
+my e: 20.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	15		18		-
+oppAsp	34		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles13
+node id: 613
+Charles normalized utility: 0.18181819
+David normalized utility: 0.006849315
+my asp level: 0.15341696070613708
+opp asp level: 0.335708732942494
+my orig gub: 84.0
+my e: 21.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	14		22		-
+oppAsp	35		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles15
+node id: 625
+Charles normalized utility: 0.22077923
+David normalized utility: 0.006849315
+my asp level: 0.14237069534182978
+opp asp level: 0.34794535995791476
+my orig gub: 84.0
+my e: 24.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	13		29		-
+oppAsp	36		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles20
+node id: 655
+Charles normalized utility: 0.2857143
+David normalized utility: 0.006849315
+my asp level: 0.13214040412960715
+opp asp level: 0.36010074615631815
+my orig gub: 84.0
+my e: 29.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	12		13		-
+oppAsp	37		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles9
+node id: 589
+Charles normalized utility: 0.12987013
+David normalized utility: 0.006849315
+my asp level: 0.12260783707545031
+opp asp level: 0.37225497822080106
+my orig gub: 84.0
+my e: 17.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	11		32		-
+oppAsp	38		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles23
+node id: 673
+Charles normalized utility: 0.32467532
+David normalized utility: 0.006849315
+my asp level: 0.11390109789348923
+opp asp level: 0.38416780163026837
+my orig gub: 84.0
+my e: 32.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	11		12		-
+oppAsp	40		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles8
+node id: 583
+Charles normalized utility: 0.116883114
+David normalized utility: 0.006849315
+my asp level: 0.10589139041603379
+opp asp level: 0.3959225103124005
+my orig gub: 84.0
+my e: 16.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	10		10		-
+oppAsp	41		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles7
+node id: 577
+Charles normalized utility: 0.103896104
+David normalized utility: 0.006849315
+my asp level: 0.09830671340271391
+opp asp level: 0.4078711441810705
+my orig gub: 84.0
+my e: 15.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	9		27		-
+oppAsp	42		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles19
+node id: 649
+Charles normalized utility: 0.27272728
+David normalized utility: 0.006849315
+my asp level: 0.09149534117205738
+opp asp level: 0.4193901265967932
+my orig gub: 84.0
+my e: 28.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	9		9		-
+oppAsp	43		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles6
+node id: 571
+Charles normalized utility: 0.09090909
+David normalized utility: 0.006849315
+my asp level: 0.08520738218851498
+opp asp level: 0.4307945544212435
+my orig gub: 84.0
+my e: 14.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	8		14		-
+oppAsp	44		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles10
+node id: 595
+Charles normalized utility: 0.14285715
+David normalized utility: 0.006849315
+my asp level: 0.07936520388115464
+opp asp level: 0.44216096490245466
+my orig gub: 84.0
+my e: 18.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	7		16		-
+oppAsp	45		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles11
+node id: 601
+Charles normalized utility: 0.15584415
+David normalized utility: 0.006849315
+my asp level: 0.07397485543038862
+opp asp level: 0.4534135832685742
+my orig gub: 84.0
+my e: 19.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	7		34		-
+oppAsp	46		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles100
+node id: 993
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.0690332410632496
+opp asp level: 0.4644796528047625
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		6		-
+oppAsp	48		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles5
+node id: 565
+Charles normalized utility: 0.064935066
+David normalized utility: 0.006849315
+my asp level: 0.06445665772335574
+opp asp level: 0.4754722530320342
+my orig gub: 84.0
+my e: 12.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		34		-
+oppAsp	49		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 3 to agent 0
+proposal id: Charles120
+node id: 2027
+Alice normalized utility: 0.02739726
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.0601786510457315
+opp asp level: 0.48650002079323273
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		34		-
+oppAsp	50		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 3 to agent 0
+proposal id: Charles50
+node id: 829
+Alice normalized utility: 0.02739726
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.0563097054553412
+opp asp level: 0.4972011994116671
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	5		34		-
+oppAsp	51		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 3 to agent 0
+proposal id: Charles99
+node id: 979
+Alice normalized utility: 0.02739726
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.05270245262394724
+opp asp level: 0.5079027955610304
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	5		5		-
+oppAsp	52		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles4
+node id: 559
+Charles normalized utility: 0.051948052
+David normalized utility: 0.006849315
+my asp level: 0.04939549527595122
+opp asp level: 0.518426977869889
+my orig gub: 84.0
+my e: 11.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	5		34		-
+oppAsp	53		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 3 to agent 0
+proposal id: Charles110
+node id: 1125
+Alice normalized utility: 0.02739726
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.04629348921831211
+opp asp level: 0.5290204361230285
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		34		-
+oppAsp	54		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 7 units of 3 to agent 0
+proposal id: Charles43
+node id: 787
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.04344275397990216
+opp asp level: 0.5394723518916907
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		34		-
+oppAsp	55		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 3 units of 3 to agent 0
+proposal id: Charles77
+node id: 877
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.0408640853458514
+opp asp level: 0.5496143941572358
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		4		-
+oppAsp	56		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles3
+node id: 553
+Charles normalized utility: 0.038961038
+David normalized utility: 0.006849315
+my asp level: 0.03844366367376917
+opp asp level: 0.5598250200455579
+my orig gub: 84.0
+my e: 10.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		34		-
+oppAsp	57		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 8 units of 3 to agent 0
+proposal id: Charles108
+node id: 1097
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.03623240903759051
+opp asp level: 0.5698328434444787
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		34		-
+oppAsp	58		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 8 units of 3 to agent 0
+proposal id: Charles45
+node id: 801
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.03417791983030649
+opp asp level: 0.5798073051646648
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		34		-
+oppAsp	59		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 4 units of 3 to agent 0
+proposal id: Charles114
+node id: 1944
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.03223988887651075
+opp asp level: 0.5899111332666888
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		34		-
+oppAsp	60		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 4 units of 3 to agent 0
+proposal id: Charles104
+node id: 1041
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.030544530881409848
+opp asp level: 0.5993928109401546
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		34		-
+oppAsp	61		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 9 units of 3 to agent 0
+proposal id: Charles47
+node id: 815
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.028935107035820917
+opp asp level: 0.60903923980646
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		34		-
+oppAsp	62		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 7 units of 3 to agent 0
+proposal id: Charles117
+node id: 2012
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.027454528148478485
+opp asp level: 0.6185576350053862
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		34		-
+oppAsp	63		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 6 units of 3 to agent 0
+proposal id: Charles40
+node id: 773
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.026065709305643336
+opp asp level: 0.6281386855057975
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		3		-
+oppAsp	64		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles2
+node id: 547
+Charles normalized utility: 0.025974026
+David normalized utility: 0.006849315
+my asp level: 0.024781276067479263
+opp asp level: 0.6376540048980625
+my orig gub: 84.0
+my e: 9.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	65		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 3 units of 3 to agent 0
+proposal id: Charles113
+node id: 1938
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.023612409224923248
+opp asp level: 0.646949491191265
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	66		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 9 units of 3 to agent 0
+proposal id: Charles109
+node id: 1111
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.02254775771156614
+opp asp level: 0.6560298269675987
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	67		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 7 units of 3 to agent 0
+proposal id: Charles107
+node id: 1083
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.021554818578574886
+opp asp level: 0.6651111283845101
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+16502 Charles: Proposal received Bob96
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      40.0       8.0       7.0
+lb               0.0       0.0      40.0       8.0       0.0
+
+nut              ---       ---        36         1         3
+prb                -         -        63         -        49
+Expansion heuristic: 22.143772
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	67		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 5 units of 3 to agent 0
+proposal id: Charles105
+node id: 1055
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.020632541256059844
+opp asp level: 0.6741616513833154
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+16795 Charles: Proposal received Bob93
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      39.0       8.0       7.0
+lb               0.0       0.0      39.0       8.0       0.0
+
+nut              ---       ---        35         1         3
+prb                -         -        62         -        49
+Expansion heuristic: 21.942465
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	68		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 3 units of 3 to agent 0
+proposal id: Charles103
+node id: 1027
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.019784534571525625
+opp asp level: 0.6830916500568839
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	69		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 2 units of 3 to agent 0
+proposal id: Charles112
+node id: 1700
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.019004616964486187
+opp asp level: 0.691902927024573
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	70		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 6 units of 3 to agent 0
+proposal id: Charles106
+node id: 1069
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.01827789113316891
+opp asp level: 0.700713367376011
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+17691 Charles: Proposal received Bob91
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      38.0       8.0       7.0
+lb               0.0       0.0      38.0       8.0       0.0
+
+nut              ---       ---        34         1         3
+prb                -         -        62         -        49
+Expansion heuristic: 21.741158
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	71		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 9 units of 3 to agent 0
+proposal id: Charles98
+node id: 965
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.017609860147164036
+opp asp level: 0.7094062849359818
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	72		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 6 units of 3 to agent 0
+proposal id: Charles84
+node id: 923
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.01699562543946964
+opp asp level: 0.7179834403434898
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	73		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 5 units of 3 to agent 0
+proposal id: Charles115
+node id: 1984
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.016432524355363243
+opp asp level: 0.7264184014408956
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+18590 Charles: Proposal received Bob89
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      36.0       8.0       7.0
+lb               0.0       0.0      36.0       8.0       0.0
+
+nut              ---       ---        32         1         3
+prb                -         -        60         -        49
+Expansion heuristic: 21.338545
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	73		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 2 units of 3 to agent 0
+proposal id: Charles75
+node id: 863
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.01590934394864818
+opp asp level: 0.7348252440902576
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+18899 Charles: Proposal received Bob87
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      35.0       8.0       7.0
+lb               0.0       0.0      35.0       8.0       0.0
+
+nut              ---       ---        31         1         3
+prb                -         -        60         -        49
+Expansion heuristic: 21.137238
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		34		-
+oppAsp	74		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 6 units of 3 to agent 0
+proposal id: Charles116
+node id: 1998
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.015425080975377314
+opp asp level: 0.7431755261029308
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		-
+oppAsp	75		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 8 units of 3 to agent 0
+proposal id: Charles118
+node id: 2017
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.01497839041984006
+opp asp level: 0.7514419340012752
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		-
+oppAsp	76		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 9 units of 3 to agent 0
+proposal id: Charles119
+node id: 2022
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.014565042986001697
+opp asp level: 0.7596523600984046
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		-
+oppAsp	77		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 5 units of 3 to agent 0
+proposal id: Charles38
+node id: 759
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.014183868147267575
+opp asp level: 0.7677800442597449
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+20097 Charles: Proposal received Bob85
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      34.0       8.0       7.0
+lb               0.0       0.0      34.0       8.0       0.0
+
+nut              ---       ---        29         1         3
+prb                -         -        59         -        49
+Expansion heuristic: 20.93593
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		-
+oppAsp	78		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 4 units of 3 to agent 0
+proposal id: Charles36
+node id: 745
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.013837952564746958
+opp asp level: 0.7756932744846472
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		-
+oppAsp	78		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 2 units of 3 to agent 0
+proposal id: Charles30
+node id: 709
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.013515434468971632
+opp asp level: 0.7836068134623031
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+20703 Charles: Proposal received Bob81
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      33.0       8.0       7.0
+lb               0.0       0.0      33.0       8.0       0.0
+
+nut              ---       ---        28         1         3
+prb                -         -        59         -        49
+Expansion heuristic: 20.734625
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		-
+oppAsp	79		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 2 units of 3 to agent 0
+proposal id: Charles102
+node id: 1013
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.013219765261256788
+opp asp level: 0.7913891597353929
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+21008 Charles: Proposal received Bob78
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      31.0       8.0       7.0
+lb               0.0       0.0      31.0       8.0       0.0
+
+nut              ---       ---        26         1         3
+prb                -         -        58         -        49
+Expansion heuristic: 20.332008
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	80		1		1
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	81		1		1
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	81		1		1
+
+21905 Charles: Proposal received Bob74
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      30.0       8.0       7.0
+lb               0.0       0.0      30.0       8.0       0.0
+
+nut              ---       ---        25         1         3
+prb                -         -        57         -        49
+Expansion heuristic: 20.130701
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	82		1		1
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	83		1		1
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	84		1		1
+
+22814 Charles: Proposal received Bob72
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      29.0       8.0       7.0
+lb               0.0       0.0      29.0       8.0       0.0
+
+nut              ---       ---        24         1         3
+prb                -         -        56         -        49
+Expansion heuristic: 19.929394
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	84		1		1
+
+23116 Charles: Proposal received Bob70
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      28.0       8.0       7.0
+lb               0.0       0.0      28.0       8.0       0.0
+
+nut              ---       ---        22         1         3
+prb                -         -        56         -        49
+Expansion heuristic: 19.728088
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	85		1		1
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	86		1		1
+
+23715 Charles: Proposal received Bob67
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      26.0       8.0       7.0
+lb               0.0       0.0      26.0       8.0       0.0
+
+nut              ---       ---        20         1         3
+prb                -         -        55         -        49
+Expansion heuristic: 19.325474
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	87		1		1
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	87		1		1
+
+24314 Charles: Proposal received Bob65
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      25.0       8.0       7.0
+lb               0.0       0.0      25.0       8.0       0.0
+
+nut              ---       ---        19         1         3
+prb                -         -        54         -        49
+Expansion heuristic: 19.124166
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	88		1		1
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		1
+oppAsp	89		1		1
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		1		-
+oppAsp	89		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+proposal id: Charles1
+node id: 541
+Charles normalized utility: 0.012987013
+David normalized utility: 0.006849315
+my asp level: 0.010819665552693758
+opp asp level: 0.8931201474700152
+my orig gub: 84.0
+my e: 8.0
+*****
+
+---------------------------------------
+
+25210 Charles: Proposal received Bob63
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      24.0       8.0       7.0
+lb               0.0       0.0      24.0       8.0       0.0
+
+nut              ---       ---        18         1         3
+prb                -         -        54         -        49
+Expansion heuristic: 18.92286
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	90		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 8 units of 3 to agent 0
+proposal id: Charles97
+node id: 951
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.010731435428095737
+opp asp level: 0.8997910507956104
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+25511 Charles: Proposal received Bob60
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      23.0       8.0       7.0
+lb               0.0       0.0      23.0       8.0       0.0
+
+nut              ---       ---        17         1         3
+prb                -         -        53         -        49
+Expansion heuristic: 18.721554
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	91		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 1 units of 3 to agent 0
+proposal id: Charles68
+node id: 849
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.01064812041323504
+opp asp level: 0.90655071057511
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+25810 Charles: Proposal received Bob58
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      21.0       8.0       7.0
+lb               0.0       0.0      21.0       8.0       0.0
+
+nut              ---       ---        14         1         3
+prb                -         -        52         -        49
+Expansion heuristic: 18.31894
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	91		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 5 units of 3 to agent 0
+proposal id: Charles82
+node id: 909
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.010572787153929286
+opp asp level: 0.9131103978167946
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	92		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 3 units of 3 to agent 0
+proposal id: Charles33
+node id: 727
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.010501675124340304
+opp asp level: 0.9197566252658174
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	93		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 1 units of 3 to agent 0
+proposal id: Charles101
+node id: 999
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.010437388787168933
+opp asp level: 0.9262064453068932
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+26709 Charles: Proposal received Bob56
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      20.0       8.0       7.0
+lb               0.0       0.0      20.0       8.0       0.0
+
+nut              ---       ---        13         1         3
+prb                -         -        51         -        49
+Expansion heuristic: 18.117632
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	93		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 4 units of 3 to agent 0
+proposal id: Charles79
+node id: 895
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.01037805839200745
+opp asp level: 0.9325919086673998
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	94		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 1 units of 3 to agent 0
+proposal id: Charles111
+node id: 1145
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.010322598716560272
+opp asp level: 0.938997800406518
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+27319 Charles: Proposal received Bob54
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      19.0       8.0       7.0
+lb               0.0       0.0      19.0       8.0       0.0
+
+nut              ---       ---        12         1         3
+prb                -         -        51         -        49
+Expansion heuristic: 17.916327
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	95		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 1 units of 3 to agent 0
+proposal id: Charles27
+node id: 700
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.010272279854132593
+opp asp level: 0.9452348060970491
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		34		1
+oppAsp	95		0		1
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 3 gives 2 units of 4 to agent 4
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 10 units of 1 to agent 3
+agent 4 gives 7 units of 3 to agent 0
+proposal id: Charles94
+node id: 937
+Alice normalized utility: 0.01369863
+Charles normalized utility: 0.33766234
+David normalized utility: 0.006849315
+my asp level: 0.01022582769554703
+opp asp level: 0.9514097856804247
+my orig gub: 84.0
+my e: 33.0
+*****
+
+---------------------------------------
+
+27909 Charles: Proposal received Bob52
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      18.0       8.0       7.0
+lb               0.0       0.0      18.0       8.0       0.0
+
+nut              ---       ---        11         1         3
+prb                -         -        50         -        49
+Expansion heuristic: 17.715017
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		-		1
+oppAsp	96		-		1
+
+28214 Charles: Proposal received Bob49
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      16.0       8.0       7.0
+lb               0.0       0.0      16.0       8.0       0.0
+
+nut              ---       ---         9         1         3
+prb                -         -        49         -        49
+Expansion heuristic: 17.312405
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+28240 Charles120 ACCEPTED by 0
+---------------------------------------
+
+
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		-		1
+oppAsp	96		-		1
+
+28515 Charles: Proposal received Bob46
+
+               Alice       Eve       Bob   Charles     David
+ub              89.0      65.0      86.0      77.0     148.0
+e               16.0       0.0      15.0       8.0       7.0
+lb               0.0       0.0      15.0       8.0       0.0
+
+nut              ---       ---         8         1         3
+prb                -         -        48         -        49
+Expansion heuristic: 17.111095
+---------------------------------------
+
+
+Still waiting for: {3, 4}
+
+
+---------------------------------------
+28542 Charles50 ACCEPTED by 0
+---------------------------------------
+
+
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		-		1
+oppAsp	97		-		1
+
+
+---------------------------------------
+28846 Charles99 ACCEPTED by 0
+---------------------------------------
+
+
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		-		1
+oppAsp	98		-		0
+
+
+---------------------------------------
+29141 Charles110 ACCEPTED by 0
+---------------------------------------
+
+
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		-		1
+oppAsp	98		-		0
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		-		1
+oppAsp	99		-		0
+
+
+---------------------------------------
+29743 Charles43 ACCEPTED by 0
+---------------------------------------
+
+

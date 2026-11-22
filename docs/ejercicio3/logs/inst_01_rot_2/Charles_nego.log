@@ -1,0 +1,1195 @@
+
+Decision: WAIT, at time 4 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9989382307104531 opponent aspiration level: 0.0010617692895469872
+Decision: WAIT, at time 298 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9239356451716367 opponent aspiration level: 0.07606435482836331
+Decision: WAIT, at time 599 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8530347692677662 opponent aspiration level: 0.14696523073223375
+Decision: WAIT, at time 897 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.788258359270755 opponent aspiration level: 0.21174164072924495
+Decision: WAIT, at time 1196 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7282644877431463 opponent aspiration level: 0.2717355122568536
+Decision: WAIT, at time 1497 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6725377823287563 opponent aspiration level: 0.3274622176712437
+Decision: WAIT, at time 1796 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.621460696613758 opponent aspiration level: 0.378539303386242
+Decision: WAIT, at time 2095 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5743193278238601 opponent aspiration level: 0.42568067217613986
+Decision: WAIT, at time 2394 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5308104114423483 opponent aspiration level: 0.4691895885576517
+Decision: WAIT, at time 2705 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.489108663031262 opponent aspiration level: 0.510891336968738
+Decision: WAIT, at time 2993 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.4534728821878202 opponent aspiration level: 0.5465271178121798
+Decision: WAIT, at time 3291 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.4193855849530438 opponent aspiration level: 0.5806144150469562
+Decision: WAIT, at time 3591 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3877136065119752 opponent aspiration level: 0.6122863934880248
+Decision: WAIT, at time 3890 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.35858349200231865 opponent aspiration level: 0.6414165079976814
+Decision: WAIT, at time 4189 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3316979825460019 opponent aspiration level: 0.6683020174539981
+Decision: WAIT, at time 4490 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.306724750660167 opponent aspiration level: 0.693275249339833
+Decision: WAIT, at time 4787 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.2839822786236441 opponent aspiration level: 0.7160177213763559
+Decision: WAIT, at time 5086 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.2628451248931367 opponent aspiration level: 0.7371548751068633
+Decision: WAIT, at time 5386 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.24327402667476228 opponent aspiration level: 0.7567259733252377
+Decision: WAIT, at time 5686 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.22521581218802178 opponent aspiration level: 0.7747841878119782
+Decision: WAIT, at time 5988 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.20850020308285844 opponent aspiration level: 0.7914997969171416
+Decision: WAIT, at time 6292 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.19288423504789487 opponent aspiration level: 0.8071157649521051
+Decision: WAIT, at time 6598 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.17844944969197618 opponent aspiration level: 0.8215505503080238
+Decision: WAIT, at time 6905 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.16511022322572022 opponent aspiration level: 0.8348897767742798
+Decision: WAIT, at time 7204 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.15313269075789748 opponent aspiration level: 0.8468673092421025
+Decision: WAIT, at time 7504 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.14204257581951762 opponent aspiration level: 0.8579574241804824
+Decision: WAIT, at time 7803 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.13184250831564004 opponent aspiration level: 0.86815749168436
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	12		13		-
+oppAsp	88		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+proposal id: Charles49
+node id: 885
+Charles normalized utility: 0.12903225
+David normalized utility: 0.0091743115
+my asp level: 0.12236793795500078
+opp asp level: 0.8776320620449992
+my orig gub: 127.0
+my e: 46.0
+*****
+
+---------------------------------------
+Decision: WAIT, at time 8403 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.1136838889191828 opponent aspiration level: 0.8863161110808172
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	11		11		-
+oppAsp	89		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+proposal id: Charles46
+node id: 875
+Charles normalized utility: 0.10752688
+David normalized utility: 0.0091743115
+my asp level: 0.10572048905336062
+opp asp level: 0.8942795109466394
+my orig gub: 127.0
+my e: 44.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	10		11		-
+oppAsp	90		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 3
+proposal id: Charles50
+node id: 886
+Charles normalized utility: 0.10752688
+David normalized utility: 0.0091743115
+Alice normalized utility: 0.014285714
+my asp level: 0.09827166422938871
+opp asp level: 0.9017283357706113
+my orig gub: 127.0
+my e: 44.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	9		10		-
+oppAsp	91		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+proposal id: Charles43
+node id: 865
+Charles normalized utility: 0.09677419
+David normalized utility: 0.0091743115
+my asp level: 0.09140049090659197
+opp asp level: 0.908599509093408
+my orig gub: 127.0
+my e: 43.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	9		10		-
+oppAsp	91		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 3
+proposal id: Charles47
+node id: 876
+Charles normalized utility: 0.09677419
+David normalized utility: 0.0091743115
+Alice normalized utility: 0.014285714
+my asp level: 0.08514309227007655
+opp asp level: 0.9148569077299235
+my orig gub: 127.0
+my e: 43.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	8		11		-
+oppAsp	92		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 4
+proposal id: Charles51
+node id: 887
+Charles normalized utility: 0.10752688
+David normalized utility: 0.0091743115
+Bob normalized utility: 0.013297873
+my asp level: 0.07932738337437306
+opp asp level: 0.9206726166256269
+my orig gub: 127.0
+my e: 44.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	7		8		-
+oppAsp	93		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+proposal id: Charles40
+node id: 855
+Charles normalized utility: 0.07526882
+David normalized utility: 0.0091743115
+my asp level: 0.07395980074922437
+opp asp level: 0.9260401992507756
+my orig gub: 127.0
+my e: 41.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	7		8		-
+oppAsp	93		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 3
+proposal id: Charles44
+node id: 866
+Charles normalized utility: 0.07526882
+David normalized utility: 0.0091743115
+Alice normalized utility: 0.014285714
+my asp level: 0.06884689626044738
+opp asp level: 0.9311531037395526
+my orig gub: 127.0
+my e: 41.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		6		-
+oppAsp	94		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+proposal id: Charles37
+node id: 845
+Charles normalized utility: 0.06451613
+David normalized utility: 0.0091743115
+my asp level: 0.06422832282193314
+opp asp level: 0.9357716771780669
+my orig gub: 127.0
+my e: 40.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		6		-
+oppAsp	94		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 3
+proposal id: Charles41
+node id: 856
+Charles normalized utility: 0.06451613
+David normalized utility: 0.0091743115
+Alice normalized utility: 0.014285714
+my asp level: 0.060010687415399167
+opp asp level: 0.9399893125846008
+my orig gub: 127.0
+my e: 40.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		10		-
+oppAsp	94		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 4
+proposal id: Charles48
+node id: 877
+Charles normalized utility: 0.09677419
+David normalized utility: 0.0091743115
+Bob normalized utility: 0.013297873
+my asp level: 0.056119083380294255
+opp asp level: 0.9438809166197057
+my orig gub: 127.0
+my e: 43.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	5		8		-
+oppAsp	95		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 4
+proposal id: Charles45
+node id: 867
+Charles normalized utility: 0.07526882
+David normalized utility: 0.0091743115
+Bob normalized utility: 0.013297873
+my asp level: 0.05251681517760698
+opp asp level: 0.947483184822393
+my orig gub: 127.0
+my e: 41.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	5		6		-
+oppAsp	95		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 4
+proposal id: Charles42
+node id: 857
+Charles normalized utility: 0.06451613
+David normalized utility: 0.0091743115
+Bob normalized utility: 0.013297873
+my asp level: 0.049215106232337935
+opp asp level: 0.9507848937676621
+my orig gub: 127.0
+my e: 40.0
+*****
+
+---------------------------------------
+Decision: WAIT, at time 12306 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.04618739088166546 opponent aspiration level: 0.9538126091183345
+Decision: WAIT, at time 12609 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.043337255318878 opponent aspiration level: 0.956662744681122
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		4		-
+oppAsp	96		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+proposal id: Charles34
+node id: 835
+Charles normalized utility: 0.043010753
+David normalized utility: 0.0091743115
+my asp level: 0.040742872341706704
+opp asp level: 0.9592571276582933
+my orig gub: 127.0
+my e: 38.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		4		-
+oppAsp	96		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 3
+proposal id: Charles38
+node id: 846
+Charles normalized utility: 0.043010753
+David normalized utility: 0.0091743115
+Alice normalized utility: 0.014285714
+my asp level: 0.038271586234728594
+opp asp level: 0.9617284137652714
+my orig gub: 127.0
+my e: 38.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		4		-
+oppAsp	96		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 4
+proposal id: Charles39
+node id: 847
+Charles normalized utility: 0.043010753
+David normalized utility: 0.0091743115
+Bob normalized utility: 0.013297873
+my asp level: 0.03613133093637533
+opp asp level: 0.9638686690636247
+my orig gub: 127.0
+my e: 38.0
+*****
+
+---------------------------------------
+Decision: WAIT, at time 13809 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.0340725541977458 opponent aspiration level: 0.9659274458022542
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		3		-
+oppAsp	97		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+proposal id: Charles31
+node id: 825
+Charles normalized utility: 0.032258064
+David normalized utility: 0.0091743115
+my asp level: 0.03216790864861718
+opp asp level: 0.9678320913513828
+my orig gub: 127.0
+my e: 37.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		3		-
+oppAsp	97		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 3
+proposal id: Charles35
+node id: 836
+Charles normalized utility: 0.032258064
+David normalized utility: 0.0091743115
+Alice normalized utility: 0.014285714
+my asp level: 0.030439743398939068
+opp asp level: 0.9695602566010609
+my orig gub: 127.0
+my e: 37.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		3		-
+oppAsp	97		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 4
+proposal id: Charles36
+node id: 837
+Charles normalized utility: 0.032258064
+David normalized utility: 0.0091743115
+Bob normalized utility: 0.013297873
+my asp level: 0.02882889124374377
+opp asp level: 0.9711711087562562
+my orig gub: 127.0
+my e: 37.0
+*****
+
+---------------------------------------
+Decision: WAIT, at time 15015 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.027328745089454487 opponent aspiration level: 0.9726712549105455
+Decision: WAIT, at time 15318 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.02595041321109759 opponent aspiration level: 0.9740495867889024
+Decision: WAIT, at time 15620 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.024683678216134375 opponent aspiration level: 0.9753163217838656
+Decision: WAIT, at time 15916 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.02353779081026386 opponent aspiration level: 0.9764622091897361
+Decision: WAIT, at time 16219 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.022455320073639817 opponent aspiration level: 0.9775446799263602
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		2		-
+oppAsp	98		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+proposal id: Charles30
+node id: 815
+Charles normalized utility: 0.021505376
+David normalized utility: 0.0091743115
+my asp level: 0.021466818544736754
+opp asp level: 0.9785331814552632
+my orig gub: 127.0
+my e: 36.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		2		-
+oppAsp	98		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 3
+proposal id: Charles32
+node id: 826
+Charles normalized utility: 0.021505376
+David normalized utility: 0.0091743115
+Alice normalized utility: 0.014285714
+my asp level: 0.020551810852855956
+opp asp level: 0.979448189147144
+my orig gub: 127.0
+my e: 36.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	2		2		-
+oppAsp	98		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 1 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 2 to agent 1
+agent 2 gives 10 units of 2 to agent 4
+proposal id: Charles33
+node id: 827
+Charles normalized utility: 0.021505376
+David normalized utility: 0.0091743115
+Bob normalized utility: 0.013297873
+my asp level: 0.019713147846303847
+opp asp level: 0.9802868521536962
+my orig gub: 127.0
+my e: 36.0
+*****
+
+---------------------------------------
+Decision: WAIT, at time 17424 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01892420139288864 opponent aspiration level: 0.9810757986071114
+Decision: WAIT, at time 17725 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01820637200085884 opponent aspiration level: 0.9817936279991412
+Decision: WAIT, at time 18024 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.017548435503217275 opponent aspiration level: 0.9824515644967827
+Decision: WAIT, at time 18326 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.016935346599261325 opponent aspiration level: 0.9830646534007387
+Decision: WAIT, at time 18626 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01637354969241156 opponent aspiration level: 0.9836264503075884
+Decision: WAIT, at time 18932 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.015845232852823687 opponent aspiration level: 0.9841547671471763
+Decision: WAIT, at time 19233 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.015366175460574949 opponent aspiration level: 0.984633824539425
+Decision: WAIT, at time 19530 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.014929910366937471 opponent aspiration level: 0.9850700896330625
+Decision: WAIT, at time 19830 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.014523137558217436 opponent aspiration level: 0.9854768624417826
+Decision: WAIT, at time 20130 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.0141478090740782 opponent aspiration level: 0.9858521909259218
+
+
+---------------------------------------
+20149 Charles50 ACCEPTED by 3
+---------------------------------------
+
+
+Decision: WAIT, at time 20430 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.013801494207434484 opponent aspiration level: 0.9861985057925655
+
+
+---------------------------------------
+20453 Charles47 ACCEPTED by 3
+---------------------------------------
+
+
+Decision: WAIT, at time 20730 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.013481950149557886 opponent aspiration level: 0.9865180498504421
+
+
+---------------------------------------
+20757 Charles44 ACCEPTED by 3
+---------------------------------------
+
+
+
+20782 Charles: Proposal received Eve244
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 21030 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.013187107465171377 opponent aspiration level: 0.9868128925348286
+
+
+---------------------------------------
+21054 Charles41 ACCEPTED by 3
+---------------------------------------
+
+
+
+21090 Charles: Proposal received Eve245
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 21334 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.012911575173727763 opponent aspiration level: 0.9870884248262722
+
+
+---------------------------------------
+21353 Charles38 ACCEPTED by 3
+---------------------------------------
+
+
+
+21389 Charles: Proposal received Eve253
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 21634 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01266082357775311 opponent aspiration level: 0.9873391764222469
+
+
+---------------------------------------
+21659 Charles35 ACCEPTED by 3
+---------------------------------------
+
+
+
+21691 Charles: Proposal received Eve246
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 21933 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.012430196283098605 opponent aspiration level: 0.9875698037169014
+
+
+---------------------------------------
+21956 Charles32 ACCEPTED by 3
+---------------------------------------
+
+
+
+21992 Charles: Proposal received Eve247
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 22237 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01221392346868333 opponent aspiration level: 0.9877860765313167
+
+22297 Charles: Proposal received Eve248
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 22537 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.012017101698369559 opponent aspiration level: 0.9879828983016304
+
+22599 Charles: Proposal received Eve249
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 22843 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011832009444591729 opponent aspiration level: 0.9881679905554083
+
+22904 Charles: Proposal received Eve250
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 23140 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011666317607530008 opponent aspiration level: 0.98833368239247
+
+23206 Charles: Proposal received Eve251
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 23439 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01151232142689329 opponent aspiration level: 0.9884876785731067
+
+23509 Charles: Proposal received Eve252
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 23738 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011370191337793378 opponent aspiration level: 0.9886298086622066
+
+23799 Charles: Proposal received Eve254
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               33.0      35.0      37.0      28.0      68.0
+lb              33.0      34.0       0.0       0.0       0.0
+
+nut               21         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 56.671875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 24038 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011238591692494637 opponent aspiration level: 0.9887614083075054
+
+24105 Charles: Proposal received Eve243
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               32.0      35.0      37.0      28.0      68.0
+lb              32.0      34.0       0.0       0.0       0.0
+
+nut               20         1       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 55.945312
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 24338 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011117164954216219 opponent aspiration level: 0.9888828350457838
+
+24409 Charles: Proposal received Eve242
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               31.0      35.0      37.0      28.0      68.0
+lb              31.0      34.0       0.0       0.0       0.0
+
+nut               18         1       ---       ---       ---
+prb               59         -         -         -         -
+Expansion heuristic: 55.21875
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 24637 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01100548343115737 opponent aspiration level: 0.9889945165688426
+
+24709 Charles: Proposal received Eve20
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               30.0      35.0      37.0      28.0      68.0
+lb              30.0      34.0       0.0       0.0       0.0
+
+nut               17         1       ---       ---       ---
+prb               58         -         -         -         -
+Expansion heuristic: 54.492188
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 24938 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010901745446305622 opponent aspiration level: 0.9890982545536944
+
+25011 Charles: Proposal received Eve138
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               30.0      35.0      37.0      28.0      68.0
+lb              30.0      34.0       0.0       0.0       0.0
+
+nut               17         1       ---       ---       ---
+prb               58         -         -         -         -
+Expansion heuristic: 54.492188
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 25237 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010806662955697655 opponent aspiration level: 0.9891933370443023
+
+25317 Charles: Proposal received Eve240
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               30.0      35.0      37.0      28.0      68.0
+lb              30.0      34.0       0.0       0.0       0.0
+
+nut               17         1       ---       ---       ---
+prb               58         -         -         -         -
+Expansion heuristic: 54.492188
+---------------------------------------
+
+
+Still waiting for: {1}
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		-		1
+oppAsp	99		-		22
+
+
+---------------------------------------
+25548 ***Received a CONFIRMATION of proposal Eve244
+DEAL CONFIRMED: Eve244
+---------------------------------------
+
+
+Decision: WAIT, at time 25841 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010636353270404353 opponent aspiration level: 0.9893636467295956
+
+25917 Charles: Proposal received Eve323
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               43.0       0.0      37.0      28.0      68.0
+lb              43.0      35.0       0.0       0.0       0.0
+
+nut               37       -36       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 55.2
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 26139 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010561960195488385 opponent aspiration level: 0.9894380398045116
+
+26221 Charles: Proposal received Eve335
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               49.0       0.0      37.0      28.0      68.0
+lb              49.0      35.0       0.0       0.0       0.0
+
+nut               46       -36       ---       ---       ---
+prb               66         -         -         -         -
+Expansion heuristic: 60.72
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 26441 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01049239597507623 opponent aspiration level: 0.9895076040249238
+
+26525 Charles: Proposal received Eve338
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               44.0       0.0      37.0      28.0      68.0
+lb              44.0      35.0       0.0       0.0       0.0
+
+nut               39       -36       ---       ---       ---
+prb               61         -         -         -         -
+Expansion heuristic: 56.120003
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 26744 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010428039709386772 opponent aspiration level: 0.9895719602906132
+
+26815 Charles: Proposal received Eve351
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               45.0       0.0      37.0      28.0      68.0
+lb              45.0      35.0       0.0       0.0       0.0
+
+nut               40       -36       ---       ---       ---
+prb               62         -         -         -         -
+Expansion heuristic: 57.04
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 27049 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010368330218540778 opponent aspiration level: 0.9896316697814592
+
+27121 Charles: Proposal received Eve340
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               43.0       0.0      37.0      28.0      68.0
+lb              43.0      35.0       0.0       0.0       0.0
+
+nut               37       -36       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 55.2
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 27345 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.0103148701418313 opponent aspiration level: 0.9896851298581687
+
+27433 Charles: Proposal received Eve369
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               43.0       0.0      37.0      28.0      68.0
+lb              43.0      35.0       0.0       0.0       0.0
+
+nut               37       -36       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 55.2
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 27651 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010263888916520858 opponent aspiration level: 0.9897361110834791
+
+27723 Charles: Proposal received Eve389
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               45.0       0.0      37.0      28.0      68.0
+lb              45.0      35.0       0.0       0.0       0.0
+
+nut               40       -36       ---       ---       ---
+prb               62         -         -         -         -
+Expansion heuristic: 57.04
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 27952 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010217661102033704 opponent aspiration level: 0.9897823388979663
+
+28024 Charles: Proposal received Eve403
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               45.0       0.0      37.0      28.0      68.0
+lb              45.0      35.0       0.0       0.0       0.0
+
+nut               40       -36       ---       ---       ---
+prb               62         -         -         -         -
+Expansion heuristic: 57.04
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 28245 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010176107630012754 opponent aspiration level: 0.9898238923699872
+
+28323 Charles: Proposal received Eve396
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               44.0       0.0      37.0      28.0      68.0
+lb              44.0      35.0       0.0       0.0       0.0
+
+nut               39       -36       ---       ---       ---
+prb               61         -         -         -         -
+Expansion heuristic: 56.120003
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 28548 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010136435764079965 opponent aspiration level: 0.98986356423592
+
+28625 Charles: Proposal received Eve397
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               44.0       0.0      37.0      28.0      68.0
+lb              44.0      35.0       0.0       0.0       0.0
+
+nut               39       -36       ---       ---       ---
+prb               61         -         -         -         -
+Expansion heuristic: 56.120003
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 28855 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010099396800954175 opponent aspiration level: 0.9899006031990458
+
+28919 Charles: Proposal received Eve395
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               42.0       0.0      37.0      28.0      68.0
+lb              42.0      35.0       0.0       0.0       0.0
+
+nut               35       -36       ---       ---       ---
+prb               58         -         -         -         -
+Expansion heuristic: 54.28
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 29156 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010065925242619289 opponent aspiration level: 0.9899340747573807
+
+29220 Charles: Proposal received Eve399
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               43.0       0.0      37.0      28.0      68.0
+lb              43.0      35.0       0.0       0.0       0.0
+
+nut               37       -36       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 55.2
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 29456 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010035147888185159 opponent aspiration level: 0.9899648521118148
+
+29518 Charles: Proposal received Eve374
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               43.0       0.0      37.0      28.0      68.0
+lb              43.0      35.0       0.0       0.0       0.0
+
+nut               37       -36       ---       ---       ---
+prb               60         -         -         -         -
+Expansion heuristic: 55.2
+---------------------------------------
+
+
+Still waiting for: {1}
+Decision: WAIT, at time 29762 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010006204698168708 opponent aspiration level: 0.9899937953018313
+
+29836 Charles: Proposal received Eve360
+
+                 Eve   Charles     David     Alice       Bob
+ub              83.0     127.0     146.0      98.0     444.0
+e               42.0       0.0      37.0      28.0      68.0
+lb              42.0      35.0       0.0       0.0       0.0
+
+nut               35       -36       ---       ---       ---
+prb               58         -         -         -         -
+Expansion heuristic: 54.28
+---------------------------------------
+
+
+Still waiting for: {1}

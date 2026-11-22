@@ -1,0 +1,1015 @@
+
+Decision: WAIT, at time 10 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.9973458448887708 opponent aspiration level: 0.002654155111229186
+Decision: WAIT, at time 297 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.924129552651018 opponent aspiration level: 0.07587044734898202
+Decision: WAIT, at time 596 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.8536185267432079 opponent aspiration level: 0.14638147325679213
+Decision: WAIT, at time 897 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7881264290517875 opponent aspiration level: 0.21187357094821246
+Decision: WAIT, at time 1194 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.7284878504571248 opponent aspiration level: 0.27151214954287517
+Decision: WAIT, at time 1494 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6728840796180077 opponent aspiration level: 0.32711592038199233
+Decision: WAIT, at time 1794 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.6215814954888466 opponent aspiration level: 0.3784185045111535
+Decision: WAIT, at time 2093 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5743989175793964 opponent aspiration level: 0.4256010824206035
+Decision: WAIT, at time 2394 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.5305747643778971 opponent aspiration level: 0.469425235622103
+Decision: WAIT, at time 2693 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.4904094048704958 opponent aspiration level: 0.5095905951295042
+Decision: WAIT, at time 2992 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.4533410591380056 opponent aspiration level: 0.5466589408619944
+Decision: WAIT, at time 3299 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.41825278107335584 opponent aspiration level: 0.5817472189266442
+Decision: WAIT, at time 3594 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.38715318637040175 opponent aspiration level: 0.6128468136295983
+Decision: WAIT, at time 3897 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3576728033123583 opponent aspiration level: 0.6423271966876417
+Decision: WAIT, at time 4197 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.33075314379449505 opponent aspiration level: 0.669246856205505
+Decision: WAIT, at time 4496 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.3059953473977346 opponent aspiration level: 0.6940046526022654
+Decision: WAIT, at time 4793 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.28329336455101173 opponent aspiration level: 0.7167066354489883
+Decision: WAIT, at time 5092 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.26219502973691733 opponent aspiration level: 0.7378049702630827
+Decision: WAIT, at time 5393 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.24259846044890887 opponent aspiration level: 0.7574015395510911
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	22		23		-
+oppAsp	78		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice4
+node id: 667
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.2244649681607801
+opp asp level: 0.7755350318392199
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	21		23		-
+oppAsp	79		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice8
+node id: 683
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.20800911789841603
+opp asp level: 0.791990882101584
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	19		23		-
+oppAsp	81		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice28
+node id: 763
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.19276482486266466
+opp asp level: 0.8072351751373353
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	18		23		-
+oppAsp	82		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice6
+node id: 675
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.17851084662991612
+opp asp level: 0.8214891533700839
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	17		23		-
+oppAsp	83		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice26
+node id: 755
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.16540832064952893
+opp asp level: 0.8345916793504711
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	15		23		-
+oppAsp	85		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice10
+node id: 691
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.15336113156210884
+opp asp level: 0.8466388684378912
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	14		23		-
+oppAsp	86		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice20
+node id: 731
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.14210360188563553
+opp asp level: 0.8578963981143645
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	13		23		-
+oppAsp	87		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice12
+node id: 699
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.1318919277466567
+opp asp level: 0.8681080722533433
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	12		23		-
+oppAsp	88		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice22
+node id: 739
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.12234661917917478
+opp asp level: 0.8776533808208252
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	11		23		-
+oppAsp	89		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice24
+node id: 747
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.11365833854004281
+opp asp level: 0.8863416614599572
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	11		23		-
+oppAsp	89		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice16
+node id: 715
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.10561422931448683
+opp asp level: 0.8943857706855132
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	10		23		-
+oppAsp	90		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice18
+node id: 723
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.09809738885731734
+opp asp level: 0.9019026111426827
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	9		17		-
+oppAsp	91		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice2
+node id: 659
+Alice normalized utility: 0.16666667
+David normalized utility: 0.013157895
+my asp level: 0.09114757931116158
+opp asp level: 0.9088524206888384
+my orig gub: 36.0
+my e: 11.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	8		23		-
+oppAsp	92		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice14
+node id: 707
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+my asp level: 0.08478427190402116
+opp asp level: 0.9152157280959788
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	8		10		-
+oppAsp	92		1		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+proposal id: Alice1
+node id: 651
+Alice normalized utility: 0.1
+David normalized utility: 0.013157895
+my asp level: 0.07902951436881867
+opp asp level: 0.9209704856311813
+my orig gub: 36.0
+my e: 9.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	7		23		-
+oppAsp	93		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice29
+node id: 765
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.07362975137570071
+opp asp level: 0.9263702486242993
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	7		23		-
+oppAsp	93		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice15
+node id: 709
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.06861870681687432
+opp asp level: 0.9313812931831257
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		23		-
+oppAsp	94		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice27
+node id: 757
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.06400024815317973
+opp asp level: 0.9359997518468203
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		23		-
+oppAsp	94		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice9
+node id: 685
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.05978395082532928
+opp asp level: 0.9402160491746707
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	6		23		-
+oppAsp	94		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice11
+node id: 693
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.055894845762830214
+opp asp level: 0.9441051542371698
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	5		23		-
+oppAsp	95		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice21
+node id: 733
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.05231898686822467
+opp asp level: 0.9476810131317753
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	5		23		-
+oppAsp	95		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice19
+node id: 725
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.04903029793077929
+opp asp level: 0.9509697020692207
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	5		23		-
+oppAsp	95		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice17
+node id: 717
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.04602444750700396
+opp asp level: 0.953975552492996
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		23		-
+oppAsp	96		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice7
+node id: 677
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.043158136099368916
+opp asp level: 0.9568418639006311
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		23		-
+oppAsp	96		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice13
+node id: 701
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.04048470222448486
+opp asp level: 0.9595152977755151
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		23		-
+oppAsp	96		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice23
+node id: 741
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.038161992542951606
+opp asp level: 0.9618380074570484
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	4		23		-
+oppAsp	96		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice25
+node id: 749
+Alice normalized utility: 0.23333333
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.03591554665772134
+opp asp level: 0.9640844533422787
+my orig gub: 36.0
+my e: 13.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		17		-
+oppAsp	97		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice5
+node id: 669
+Alice normalized utility: 0.16666667
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.03387867274086265
+opp asp level: 0.9661213272591374
+my orig gub: 36.0
+my e: 11.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	3		10		-
+oppAsp	97		0		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 7 units of 0 to agent 2
+agent 2 gives 10 units of 4 to agent 0
+agent 2 gives 10 units of 4 to agent 4
+proposal id: Alice3
+node id: 661
+Alice normalized utility: 0.1
+David normalized utility: 0.013157895
+Eve normalized utility: 0.019480519
+my asp level: 0.031993871533038454
+opp asp level: 0.9680061284669615
+my orig gub: 36.0
+my e: 9.0
+*****
+
+---------------------------------------
+Decision: WAIT, at time 14426 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.030294513064298645 opponent aspiration level: 0.9697054869357014
+Decision: WAIT, at time 14725 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.028704056125582467 opponent aspiration level: 0.9712959438744175
+Decision: WAIT, at time 15028 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.027217384886692342 opponent aspiration level: 0.9727826151133077
+Decision: WAIT, at time 15323 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.02588159042205329 opponent aspiration level: 0.9741184095779467
+Decision: WAIT, at time 15626 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.024615344579285825 opponent aspiration level: 0.9753846554207142
+Decision: WAIT, at time 15929 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.02344798842050344 opponent aspiration level: 0.9765520115794966
+Decision: WAIT, at time 16234 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.02236498215107874 opponent aspiration level: 0.9776350178489213
+Decision: WAIT, at time 16534 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.02138279993661729 opponent aspiration level: 0.9786172000633827
+Decision: WAIT, at time 16834 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.020476593668100618 opponent aspiration level: 0.9795234063318994
+Decision: WAIT, at time 17131 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01964851853292049 opponent aspiration level: 0.9803514814670795
+Decision: WAIT, at time 17442 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.018849322034669047 opponent aspiration level: 0.981150677965331
+Decision: WAIT, at time 17737 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.018150465692609696 opponent aspiration level: 0.9818495343073903
+Decision: WAIT, at time 18037 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.017494294140851463 opponent aspiration level: 0.9825057058591485
+Decision: WAIT, at time 18338 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.0168869425923025 opponent aspiration level: 0.9831130574076975
+Decision: WAIT, at time 18643 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.016319578309798577 opponent aspiration level: 0.9836804216902014
+Decision: WAIT, at time 18956 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.015783659526150462 opponent aspiration level: 0.9842163404738495
+Decision: WAIT, at time 19252 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.015316631027149197 opponent aspiration level: 0.9846833689728508
+Decision: WAIT, at time 19558 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.014871283146965286 opponent aspiration level: 0.9851287168530347
+Decision: WAIT, at time 19859 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.014467481975061314 opponent aspiration level: 0.9855325180249387
+Decision: WAIT, at time 20163 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.014091453572650514 opponent aspiration level: 0.9859085464273495
+Decision: WAIT, at time 20464 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.013748168580030917 opponent aspiration level: 0.9862518314199691
+Decision: WAIT, at time 20761 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.013435565537306848 opponent aspiration level: 0.9865644344626932
+
+
+---------------------------------------
+21067 ***Received a CONFIRMATION of proposal Alice4
+DEAL CONFIRMED: Alice4
+---------------------------------------
+
+
+Decision: WAIT, at time 21071 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.013134794648185455 opponent aspiration level: 0.9868652053518145
+
+
+---------------------------------------
+	min		f.ByMe		p.2Us
+myAsp	1		27		-
+oppAsp	99		4		-
+
+Nb3Algorithm.acceptOrPropose()
+
+*****Nb3Logger.logProposalMade() WE ARE PROPOSING:
+agent 0 gives 9 units of 0 to agent 2
+agent 2 gives 3 units of 3 to agent 0
+proposal id: Alice97
+node id: 18370
+Alice normalized utility: 0.26666668
+David normalized utility: 0.039473683
+my asp level: 0.01286060289366353
+opp asp level: 0.9871393971063365
+my orig gub: 36.0
+my e: 14.0
+*****
+
+---------------------------------------
+
+
+---------------------------------------
+21653 ***Received a CONFIRMATION of proposal Alice97
+DEAL CONFIRMED: Alice97
+---------------------------------------
+
+
+Decision: WAIT, at time 21677 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.012614415260916556 opponent aspiration level: 0.9873855847390834
+Decision: WAIT, at time 21978 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.012385751101138709 opponent aspiration level: 0.9876142488988613
+Decision: WAIT, at time 22281 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.012173486436814152 opponent aspiration level: 0.9878265135631858
+Decision: WAIT, at time 22584 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011977798952739538 opponent aspiration level: 0.9880222010472605
+Decision: WAIT, at time 22883 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011799681318596322 opponent aspiration level: 0.9882003186814037
+Decision: WAIT, at time 23195 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.0116284454876453 opponent aspiration level: 0.9883715545123547
+Decision: WAIT, at time 23494 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011477265306744977 opponent aspiration level: 0.988522734693255
+Decision: WAIT, at time 23795 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011336846031191006 opponent aspiration level: 0.988663153968809
+Decision: WAIT, at time 24093 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011208563527837834 opponent aspiration level: 0.9887914364721622
+Decision: WAIT, at time 24391 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.011090140674009041 opponent aspiration level: 0.988909859325991
+Decision: WAIT, at time 24690 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010980467339888556 opponent aspiration level: 0.9890195326601114
+Decision: WAIT, at time 24990 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010878925468091438 opponent aspiration level: 0.9891210745319086
+Decision: WAIT, at time 25288 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010785838226322841 opponent aspiration level: 0.9892141617736772
+Decision: WAIT, at time 25589 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01069907493733191 opponent aspiration level: 0.9893009250626681
+Decision: WAIT, at time 25887 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010619810805915342 opponent aspiration level: 0.9893801891940847
+Decision: WAIT, at time 26186 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010546403002543392 opponent aspiration level: 0.9894535969974566
+Decision: WAIT, at time 26486 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010478437842017407 opponent aspiration level: 0.9895215621579826
+Decision: WAIT, at time 26785 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010415930825342201 opponent aspiration level: 0.9895840691746578
+Decision: WAIT, at time 27085 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010358058239224865 opponent aspiration level: 0.9896419417607751
+Decision: WAIT, at time 27384 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010304833282828385 opponent aspiration level: 0.9896951667171716
+Decision: WAIT, at time 27682 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010255870123405564 opponent aspiration level: 0.9897441298765944
+Decision: WAIT, at time 27989 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010209360560099578 opponent aspiration level: 0.9897906394399004
+Decision: WAIT, at time 28285 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010168003741284903 opponent aspiration level: 0.9898319962587151
+Decision: WAIT, at time 28586 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010129185520929673 opponent aspiration level: 0.9898708144790703
+Decision: WAIT, at time 28884 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010093722451751552 opponent aspiration level: 0.9899062775482484
+Decision: WAIT, at time 29186 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01006056316945847 opponent aspiration level: 0.9899394368305415
+
+
+---------------------------------------
+29357 Alice29 ACCEPTED by 4
+---------------------------------------
+
+
+Decision: WAIT, at time 29484 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.010030374337353987 opponent aspiration level: 0.989969625662646
+
+
+---------------------------------------
+29656 Alice15 ACCEPTED by 4
+---------------------------------------
+
+
+Decision: WAIT, at time 29784 Currently none of the deals found by me or proposed to me is selfish enough. my aspiration level: 0.01000232617531871 opponent aspiration level: 0.9899976738246813

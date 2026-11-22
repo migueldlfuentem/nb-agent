@@ -1,0 +1,77 @@
+RunMarketAndFiveAgents.main() duration=30s agentLogs=true instance=/Users/migueldlf/Documents/uimp/sistemas_multiagente/practica/Pr_ctica_Negociaci_n/nb-agent/experiments/ej3/instances/inst_04.ser
+RunFiveAgents.main() starting agent Alice a1=8.0 a2=8.0
+RunFiveAgents.main() starting agent Bob a1=2.0 a2=4.0
+RunFiveAgents.main() starting agent Charles a1=1.0 a2=1.0
+CmNegotiator.negotiate() Alice waiting for start message.
+RunFiveAgents.main() starting agent David a1=8.0 a2=1.0
+CmNegotiator.negotiate() Bob waiting for start message.
+CmNegotiator.negotiate() Charles waiting for start message.
+RunFiveAgents.main() starting agent Eve a1=1.0 a2=8.0
+CmNegotiator.negotiate() David waiting for start message.
+CmNegotiator.negotiate() Eve waiting for start message.
+CommodityMarketNotary.processAgentEntering() Five agents have registered. Let's start!
+
+REQUIREMENTS
+                GOLD       OIL      IRON     GRAIN      WOOD
+     Bob:          0         0         0         9         2
+   Alice:          0         4         0         2         0
+     Eve:          9         0         5         0         0
+   David:          7         0         0         0         8
+ Charles:          0         0         0         4         6
+ASSETS
+     Bob:        287        50        73        64       171
+   Alice:        147       118       267         1       255
+     Eve:        245       169       100        86       217
+   David:         61       292       251       127       273
+ Charles:        270       120        70       132       191
+CmNegotiator.negotiate() Alice Has received start message.
+CmNegotiator.negotiate() Bob Has received start message.
+CmNegotiator.negotiate() Charles Has received start message.
+CmNegotiator.negotiate() David Has received start message.
+CmNegotiator.negotiate() Eve Has received start message.
+
+Negotiation Sever started!
+
+29 seconds to go till deadline.
+28 seconds to go till deadline.
+27 seconds to go till deadline.
+26 seconds to go till deadline.
+25 seconds to go till deadline.
+24 seconds to go till deadline.
+23 seconds to go till deadline.
+22 seconds to go till deadline.
+21 seconds to go till deadline.
+20 seconds to go till deadline.
+19 seconds to go till deadline.
+18 seconds to go till deadline.
+17 seconds to go till deadline.
+16 seconds to go till deadline.
+15 seconds to go till deadline.
+14 seconds to go till deadline.
+13 seconds to go till deadline.
+12 seconds to go till deadline.
+11 seconds to go till deadline.
+10 seconds to go till deadline.
+9 seconds to go till deadline.
+8 seconds to go till deadline.
+7 seconds to go till deadline.
+6 seconds to go till deadline.
+5 seconds to go till deadline.
+4 seconds to go till deadline.
+3 seconds to go till deadline.
+2 seconds to go till deadline.
+1 seconds to go till deadline.
+UTILITIES:
+              BEFORE     AFTER
+     Bob:          7         7
+   Alice:          0         0
+     Eve:         20        20
+   David:          8         8
+ Charles:         31        31
+Server has stopped.
+Negotiations have finished!
+NB3STATS agent=Charles a1=1.0 a2=1.0 ubEvaluations=40616 ubTightened=0 ubPrunedImproved=3345 ubPrunedOnlyByImprovement=0 avgUbOriginal=90.30 avgUbImproved=90.30 foundByUs=0 proposedByUs=0 acceptedByUs=0 dealsMade=0
+NB3STATS agent=David a1=8.0 a2=1.0 ubEvaluations=47313 ubTightened=2911 ubPrunedImproved=2 ubPrunedOnlyByImprovement=0 avgUbOriginal=150.67 avgUbImproved=147.72 foundByUs=0 proposedByUs=0 acceptedByUs=0 dealsMade=0
+NB3STATS agent=Alice a1=8.0 a2=8.0 ubEvaluations=80037 ubTightened=6886 ubPrunedImproved=12 ubPrunedOnlyByImprovement=0 avgUbOriginal=116.99 avgUbImproved=116.04 foundByUs=0 proposedByUs=0 acceptedByUs=0 dealsMade=0
+NB3STATS agent=Bob a1=2.0 a2=4.0 ubEvaluations=83523 ubTightened=7108 ubPrunedImproved=33 ubPrunedOnlyByImprovement=0 avgUbOriginal=116.20 avgUbImproved=115.26 foundByUs=0 proposedByUs=0 acceptedByUs=0 dealsMade=0
+NB3STATS agent=Eve a1=1.0 a2=8.0 ubEvaluations=248156 ubTightened=6433 ubPrunedImproved=42 ubPrunedOnlyByImprovement=0 avgUbOriginal=118.20 avgUbImproved=117.83 foundByUs=0 proposedByUs=0 acceptedByUs=0 dealsMade=0
