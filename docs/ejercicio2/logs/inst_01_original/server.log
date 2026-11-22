@@ -1,0 +1,390 @@
+
+Server started listenting
+
+received message:
+message ID: David_0
+conversation ID: 
+from: David
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+
+received message:
+message ID: Eve_0
+conversation ID: 
+from: Eve
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name Eve
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve]
+particle: INFORM
+content: Succes! 
+Registration with name Eve successful.
+
+received message:
+message ID: Bob_0
+conversation ID: 
+from: Bob
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name Bob
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob]
+particle: INFORM
+content: Succes! 
+Registration with name Bob successful.
+
+received message:
+message ID: Charles_0
+conversation ID: 
+from: Charles
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name Charles
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles]
+particle: INFORM
+content: Succes! 
+Registration with name Charles successful.
+
+received message:
+message ID: Alice_0
+conversation ID: 
+from: Alice
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name Alice
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice]
+particle: INFORM
+content: Succes! 
+Registration with name Alice successful.
+Agent tries to register with name David
+REQUIREMENTS
+                GOLD       OIL      IRON     GRAIN      WOOD
+     Eve:          0         5         0         0         3
+     Bob:          0         4         0         0         8
+ Charles:          0         0         0         3         3
+   Alice:          0         0         6         0         9
+   David:          0         6         0         8         0
+true
+ASSETS
+     Eve:        268       201       206        29        25
+     Bob:         52       200         7       109       138
+ Charles:         82       126       257        99        20
+   Alice:        155       147       147        71       265
+   David:        299       236       265       281        37
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice, David]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice, David]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice, David]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice, David]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [Eve, Bob, Charles, Alice, David]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@53e19471
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@492ad7e3
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@356e24ea
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@78bf1b8f
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@27a24af5
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@49863941
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@31774520
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@64f20da6
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@29f79837
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@51c3e079
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@75d0b41f
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@18227450
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@5c5c6d89
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@15128254
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@6592bca5
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@20101dbb
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@8c7946
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@679b2537
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@8c7aee8
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@281a878e
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@3cec3290
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@b086b02
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@638950ff
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@1497a662
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [Eve, Bob, Charles, Alice, David]
+particle: START
+content: [Ljava.io.Serializable;@49b27ed2

@@ -1,0 +1,84 @@
+RunMarketAndFiveAgents.main() agent=original duration=30s agentLogs=true instance=/Users/migueldlf/Documents/uimp/sistemas_multiagente/practica/Pr_ctica_Negociaci_n/nb-agent/experiments/ej2/instances/inst_07.ser
+RunFiveAgents.main() starting agent Alice
+RunFiveAgents.main() starting agent Bob
+RunFiveAgents.main() starting agent Charles
+RunFiveAgents.main() starting agent David
+CmNegotiator.negotiate() Alice waiting for start message.
+CmNegotiator.negotiate() Bob waiting for start message.
+RunFiveAgents.main() starting agent Eve
+CmNegotiator.negotiate() Charles waiting for start message.
+CmNegotiator.negotiate() David waiting for start message.
+CmNegotiator.negotiate() Eve waiting for start message.
+CommodityMarketNotary.processAgentEntering() Five agents have registered. Let's start!
+
+REQUIREMENTS
+                GOLD       OIL      IRON     GRAIN      WOOD
+   David:          7         5         0         0         0
+ Charles:          0         0         0         3         1
+   Alice:          0         0        10         0         2
+     Eve:          0         0         3        10         0
+     Bob:          0         0         4         5         0
+ASSETS
+   David:         12        36       112       192        22
+ Charles:         15       230       255       287       120
+   Alice:         36        31       137       161        74
+     Eve:        184       148        38       194       137
+     Bob:        226       137        81       299       288
+CmNegotiator.negotiate() Eve Has received start message.
+CmNegotiator.negotiate() Charles Has received start message.
+CmNegotiator.negotiate() Alice Has received start message.
+CmNegotiator.negotiate() David Has received start message.
+CmNegotiator.negotiate() Bob Has received start message.
+
+Negotiation Sever started!
+
+29 seconds to go till deadline.
+28 seconds to go till deadline.
+27 seconds to go till deadline.
+26 seconds to go till deadline.
+25 seconds to go till deadline.
+24 seconds to go till deadline.
+23 seconds to go till deadline.
+22 seconds to go till deadline.
+21 seconds to go till deadline.
+20 seconds to go till deadline.
+19 seconds to go till deadline.
+18 seconds to go till deadline.
+17 seconds to go till deadline.
+16 seconds to go till deadline.
+15 seconds to go till deadline.
+14 seconds to go till deadline.
+13 seconds to go till deadline.
+12 seconds to go till deadline.
+11 seconds to go till deadline.
+10 seconds to go till deadline.
+9 seconds to go till deadline.
+8 seconds to go till deadline.
+7 seconds to go till deadline.
+6 seconds to go till deadline.
+5 seconds to go till deadline.
+4 seconds to go till deadline.
+3 seconds to go till deadline.
+2 seconds to go till deadline.
+Notary.handleIncomingMessage() proposal Charles7 accepted by: Eve
+CommodityMarketNotary.verifyValidity() DEAL CONFIRMED: Agents: [Charles, Eve]
+Charles supplies 7 units of IRON to Eve
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+
+Notary.handleIncomingMessage() proposal CONFIRMED: Charles7
+1 seconds to go till deadline.
+UTILITIES:
+              BEFORE     AFTER
+   David:          1         1
+ Charles:         95        95
+   Alice:         13        13
+     Eve:         12        15
+     Bob:         20        20
+Server has stopped.
+Negotiations have finished!

@@ -1,0 +1,698 @@
+
+Server started listenting
+
+received message:
+message ID: David_0
+conversation ID: 
+from: David
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name David
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David]
+particle: INFORM
+content: Succes! 
+Registration with name David successful.
+
+received message:
+message ID: Charles_0
+conversation ID: 
+from: Charles
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name Charles
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles]
+particle: INFORM
+content: Succes! 
+Registration with name Charles successful.
+
+received message:
+message ID: Alice_0
+conversation ID: 
+from: Alice
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name Alice
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice]
+particle: INFORM
+content: Succes! 
+Registration with name Alice successful.
+
+received message:
+message ID: Eve_0
+conversation ID: 
+from: Eve
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name Eve
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve]
+particle: INFORM
+content: Succes! 
+Registration with name Eve successful.
+
+received message:
+message ID: Bob_0
+conversation ID: 
+from: Bob
+to: [server]
+particle: REGISTER
+content: Requesting to register to the conversation with id: , playing role: null
+
+Agent tries to register with name Bob
+REQUIREMENTS
+                GOLD       OIL      IRON     GRAIN      WOOD
+   David:          7         5         0         0         0
+ Charles:          0         0         0         3         1
+   Alice:          0         0        10         0         2
+     Eve:          0         0         3        10         0
+     Bob:          0         0         4         5         0
+true
+ASSETS
+   David:         12        36       112       192        22
+ Charles:         15       230       255       287       120
+   Alice:         36        31       137       161        74
+     Eve:        184       148        38       194       137
+     Bob:        226       137        81       299       288
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve, Bob]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve, Bob]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve, Bob]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve, Bob]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: null
+to: [David, Charles, Alice, Eve, Bob]
+particle: INFORM
+content: Succes! 
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@43da80e8
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@5aa366ee
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@9972524
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@566cacff
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@41a6bb1a
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@77cfd654
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@6eab24fa
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@325dd114
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@1faf3329
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@16db2bfe
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@54f2ffcf
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@77388563
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@45e81807
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@131bfefc
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@50d467d7
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@59602914
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@1d49a470
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@3402f204
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@5653d656
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@ea37d01
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@205fd9c5
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@37c57a65
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@99f4140
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@332cb08b
+
+sent message: 
+message ID: unknown
+conversation ID: 0
+from: NOTARY
+to: [David, Charles, Alice, Eve, Bob]
+particle: START
+content: [Ljava.io.Serializable;@6d63c6da
+Registration with name Bob successful.
+
+received message:
+message ID: Charles_1
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles7
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles7 made by: Charles
+
+sent message: 
+message ID: Charles_1
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles7
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_2
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles8
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles8 made by: Charles
+
+sent message: 
+message ID: Charles_2
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles8
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_3
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles9
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles9 made by: Charles
+
+sent message: 
+message ID: Charles_3
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles9
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_4
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles10
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles10 made by: Charles
+
+sent message: 
+message ID: Charles_4
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles10
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_5
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles11
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles11 made by: Charles
+
+sent message: 
+message ID: Charles_5
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles11
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_6
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles12
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles12 made by: Charles
+
+sent message: 
+message ID: Charles_6
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles12
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_7
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles13
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles13 made by: Charles
+
+sent message: 
+message ID: Charles_7
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles13
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_8
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles6
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles6 made by: Charles
+
+sent message: 
+message ID: Charles_8
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles6
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_9
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles5
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles5 made by: Charles
+
+sent message: 
+message ID: Charles_9
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles5
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_10
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles4
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles4 made by: Charles
+
+sent message: 
+message ID: Charles_10
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles4
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_11
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles3
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles3 made by: Charles
+
+sent message: 
+message ID: Charles_11
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles3
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Charles_12
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles2
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles2 made by: Charles
+
+sent message: 
+message ID: Charles_12
+conversation ID: 
+from: Charles
+to: [Eve]
+particle: PROPOSE
+content: Proposal ID: Charles2
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+received message:
+message ID: Eve_1
+conversation ID: 
+from: Eve
+to: [Charles]
+particle: ACCEPT
+content: Proposal ID: Charles7
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+Notary.handleIncomingMessage() proposal Charles7 accepted by: Eve
+CommodityMarketNotary.verifyValidity() DEAL CONFIRMED: Agents: [Charles, Eve]
+Charles supplies 7 units of IRON to Eve
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+Eve supplies 10 units of WOOD to Charles
+
+Notary.handleIncomingMessage() proposal CONFIRMED: Charles7
+
+sent message: 
+message ID: unknown
+conversation ID: 
+from: NOTARY
+to: [Charles, Eve]
+particle: CONFIRM
+content: Proposal ID: Charles7
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
+
+sent message: 
+message ID: unknown
+conversation ID: 
+from: NOTARY
+to: [Charles, Eve]
+particle: CONFIRM
+content: Proposal ID: Charles7
+Participants: [Charles, Eve]
+Proposed Deal: [agent 1 gives 7 units of 2 to agent 3, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1, agent 3 gives 10 units of 4 to agent 1]
